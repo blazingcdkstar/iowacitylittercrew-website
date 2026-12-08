@@ -122,6 +122,8 @@
     .tab-btn:hover { color: var(--g-primary); }
     .tab-btn.active { color: var(--g-dark); border-bottom-color: var(--amber); }
     .tab-panel { padding-top: .5rem; }
+    .tab-btn-yearend { color: var(--amber) !important; font-style: italic; }
+    .tab-btn-yearend.active { color: var(--amber) !important; }
 
     /* ── STATS ── */
     .stats-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.2rem; margin: 2rem 0; }
@@ -297,6 +299,7 @@
     <button class="tab-btn active" id="tabUpcoming" onclick="showTab(this,'upcoming')">Upcoming</button>
     <button class="tab-btn" onclick="showTab(this,'completed')">2026 Completed</button>
     <button class="tab-btn" onclick="showTab(this,'archive')">Archive</button>
+    <button class="tab-btn tab-btn-yearend" onclick="showTab(this,'yearend')">&#9733; 2026 Year in Review</button>
   </div>
 
   <!-- TAB: COMPLETED -->
@@ -405,35 +408,35 @@
           <td><em>Cancelled</em></td>
           <td>&mdash;</td>
         </tr>
+        <tr>
+          <td>Nov 14, 2026</td>
+          <td>Whispering Meadows</td>
+          <td><a href="Event Photos/2026-11-14_Whispering Meadows.jpg" target="_blank"><img class="photo-thumb" src="Event Photos/2026-11-14_Whispering Meadows.jpg" alt="Whispering Meadows"></a></td>
+          <td><span class="badge">18</span></td>
+          <td><a href="https://www.meetup.com/iowa-city-litter-crew/events/315151008/" target="_blank" rel="noopener" class="lnk lnk-mu">Meetup</a> <a href="https://openlittermap.com/global?lat=41.630568&lon=-91.496758&zoom=17.00&load=true&open=true&filter=date%3A2026-11-01&fromDate=2026-11-01&toDate=2026-11-30&photo=563486" target="_blank" rel="noopener" class="lnk lnk-olm">Map</a></td>
+        </tr>
+        <tr>
+          <td>Nov 21, 2026</td>
+          <td>Sycamore Greenway</td>
+          <td><a href="Event Photos/Sycamore Greenway_sm.jpg" target="_blank"><img class="photo-thumb" src="Event Photos/Sycamore Greenway_sm.jpg" alt="Sycamore Greenway"></a></td>
+          <td><span class="badge">5</span></td>
+          <td><a href="https://www.meetup.com/iowa-city-litter-crew/events/315150564/" target="_blank" rel="noopener" class="lnk lnk-mu">Meetup</a> <a href="https://openlittermap.com/global?lat=41.631659&lon=-91.510588&zoom=17.00&load=true&open=true&filter=date%3A2026-11-01&fromDate=2026-11-01&toDate=2026-11-30&photo=563516" target="_blank" rel="noopener" class="lnk lnk-olm">Map</a></td>
+        </tr>
+        <tr>
+          <td>Dec 5, 2026</td>
+          <td>Can Shed Tour</td>
+          <td><a href="Can Shed Tour.png" target="_blank"><img class="photo-thumb" src="Can Shed Tour.png" alt="Can Shed Tour flyer"></a></td>
+          <td><em>Tour</em></td>
+          <td><a href="https://www.meetup.com/iowa-city-litter-crew/events/317093505/" target="_blank" rel="noopener" class="lnk lnk-mu">Meetup</a></td>
+        </tr>
       </tbody>
     </table>
   </div>
 
   <!-- TAB: UPCOMING -->
   <div id="tab-upcoming" class="tab-panel">
-    <p style="margin-top:1.2rem;">Join us for our remaining 2026 cleanups. All events are free — supplies provided.</p>
-    <table class="tbl">
-      <thead>
-        <tr><th>Date</th><th>Location</th><th>RSVP</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>November 14, 2026</strong></td>
-          <td><strong>Whispering Meadows</strong></td>
-          <td><a href="https://www.meetup.com/iowa-city-litter-crew/events/315151008/" target="_blank" rel="noopener" class="lnk lnk-mu">Meetup</a></td>
-        </tr>
-        <tr>
-          <td>November 21, 2026</td>
-          <td>Sycamore Greenway</td>
-          <td><a href="https://www.meetup.com/iowa-city-litter-crew/events/315150564/" target="_blank" rel="noopener" class="lnk lnk-mu">Meetup</a></td>
-        </tr>
-        <tr>
-          <td>December 5, 2026</td>
-          <td>Can Shed Tour</td>
-          <td><a href="https://www.meetup.com/iowa-city-litter-crew/events/317093505/" target="_blank" rel="noopener" class="lnk lnk-mu">Meetup</a> <a href="Can Shed Tour.png" target="_blank" rel="noopener" class="lnk">More Info</a></td>
-        </tr>
-      </tbody>
-    </table>
+    <p style="margin-top:1.2rem;">That's a wrap on 2026 — thank you to everyone who came out! Our 2027 cleanups will be posted soon. All events are free — supplies provided.</p>
+    <p><a href="https://www.meetup.com/iowa-city-litter-crew/" target="_blank" rel="noopener" class="lnk lnk-mu">Follow us on Meetup</a> to hear about new events first.</p>
   </div>
 
   <!-- TAB: ARCHIVE -->
@@ -536,6 +539,118 @@
       </div>
     </div>
   </div><!-- end tab-archive -->
+
+  <!-- TAB: 2026 YEAR IN REVIEW (mirrors "2026 Year in Review" flier, 2026 Year in Review.pdf) -->
+  <div id="tab-yearend" class="tab-panel" style="display:none;">
+
+    <!-- ===== GROUP CLEANUPS ===== -->
+    <h3 style="font-family:sans-serif;font-size:1.1rem;color:var(--g-dark);margin:1.8rem 0 0;">&#x1F9F9; Group Cleanups</h3>
+    <div class="stats-row" style="grid-template-columns:repeat(3,1fr);margin-top:1rem;">
+      <div class="stat">
+        <span class="stat-num" style="color:var(--amber);">15</span>
+        <span class="stat-label">Events</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" style="color:var(--amber);">152</span>
+        <span class="stat-label">Bags</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" style="color:var(--amber);">150+</span>
+        <span class="stat-label">Hours</span>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-top:0;">
+      <div class="card">
+        <h3>&#x1F4CD; 11 Locations Served</h3>
+        <p>Sycamore Greenway &middot; Whispering Meadows &middot; Ralston Creek &middot; Terry Trueblood Recreation Area &middot; Northside &middot; Bowery Street &middot; Sycamore Mall &middot; Wonderful Westside &middot; Iowa River Corridor Trail &middot; Wetherby Park &middot; Miller Orchard</p>
+      </div>
+      <div class="card card-amber">
+        <h3>&#x1F91D; Community Partnerships</h3>
+        <p>Partnered with four Iowa City neighborhood associations in 2026: North Side, Wonderful Westside, South District, and Miller-Orchard. Cleanups were held directly in each neighborhood, bringing volunteers into the communities where they live.</p>
+      </div>
+    </div>
+
+    <!-- ===== DATA COLLECTION FOR 2026 ===== -->
+    <h3 style="font-family:sans-serif;font-size:1.1rem;color:var(--g-dark);margin:2.4rem 0 .3rem;">&#x1F525; Data Collection for 2026</h3>
+    <p style="font-family:sans-serif;font-size:.95rem;font-weight:700;color:var(--g-primary);margin-bottom:.4rem;">4,683 photos &middot; 5,003 litter items on OpenLitterMap</p>
+    <p style="font-family:sans-serif;font-size:.88rem;color:var(--text-mid);margin-bottom:1.2rem;">On their own time, crew members pick up litter and log it on <a href="https://openlittermap.com" target="_blank" rel="noopener" style="color:var(--g-primary);">OpenLitterMap.com</a>, photographing and tagging each item to build a citywide litter dataset.</p>
+
+    <div class="grid-2" style="margin-top:0;align-items:start;">
+
+      <!-- What we found -->
+      <div class="card">
+        <h3>What We Found</h3>
+        <div style="display:flex;flex-direction:column;gap:.9rem;font-family:sans-serif;">
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:.88rem;font-weight:700;color:var(--g-dark);margin-bottom:.3rem;"><span>Soft drinks</span><span>2,261</span></div>
+            <div style="background:#e8f5e9;border-radius:5px;height:14px;"><div style="width:100%;height:100%;background:var(--g-dark);border-radius:5px;"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:.88rem;font-weight:700;color:var(--g-dark);margin-bottom:.3rem;"><span>Cigarette butts</span><span>694</span></div>
+            <div style="background:#e8f5e9;border-radius:5px;height:14px;"><div style="width:30.7%;height:100%;background:var(--g-dark);border-radius:5px;"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:.88rem;font-weight:700;color:var(--g-dark);margin-bottom:.3rem;"><span>Food packaging &amp; wrappers</span><span>660</span></div>
+            <div style="background:#e8f5e9;border-radius:5px;height:14px;"><div style="width:29.2%;height:100%;background:var(--g-dark);border-radius:5px;"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:.88rem;font-weight:700;color:var(--g-dark);margin-bottom:.3rem;"><span>Plastic bags</span><span>271</span></div>
+            <div style="background:#e8f5e9;border-radius:5px;height:14px;"><div style="width:12%;height:100%;background:var(--g-dark);border-radius:5px;"></div></div>
+          </div>
+          <div style="background:var(--g-dark);color:white;border-radius:8px;padding:.6rem .8rem;text-align:center;font-size:.88rem;font-weight:700;">33% of soft drinks are water bottles</div>
+        </div>
+      </div>
+
+      <!-- Top 10 brands -->
+      <div class="card card-amber">
+        <h3>Top 10 Brands <span style="font-family:sans-serif;font-size:.78rem;font-weight:400;color:var(--text-lt);">Jan 1 &ndash; Nov 30</span></h3>
+        <div style="display:grid;grid-template-columns:1.4rem 8.5rem 1fr 2.4rem;gap:.45rem .5rem;align-items:center;font-family:sans-serif;font-size:.86rem;color:var(--g-dark);">
+          <b>1</b><span>Great Value</span><div style="height:10px;width:100%;background:var(--g-dark);border-radius:5px;"></div><b style="text-align:right;">213</b>
+          <b>2</b><span>Kirkland</span><div style="height:10px;width:81.7%;background:var(--g-dark);border-radius:5px;"></div><b style="text-align:right;">174</b>
+          <b>3</b><span>McDonald&rsquo;s</span><div style="height:10px;width:64.8%;background:var(--g-dark);border-radius:5px;"></div><b style="text-align:right;">138</b>
+          <b>4</b><span>Hy-Vee</span><div style="height:10px;width:43.7%;background:var(--g-dark);border-radius:5px;"></div><b style="text-align:right;">93</b>
+          <b>5</b><span>Anheuser-Busch</span><div style="height:10px;width:42.3%;background:var(--g-dark);border-radius:5px;"></div><b style="text-align:right;">90</b>
+          <b>6</b><span>Fireball</span><div style="height:10px;width:27.2%;background:var(--g-dark);border-radius:5px;"></div><b style="text-align:right;">58</b>
+          <b>7</b><span>Casey&rsquo;s</span><div style="height:10px;width:26.8%;background:var(--g-dark);border-radius:5px;"></div><b style="text-align:right;">57</b>
+          <b>8</b><span>Gatorade</span><div style="height:10px;width:20.7%;background:var(--g-dark);border-radius:5px;"></div><b style="text-align:right;">44</b>
+          <b>9</b><span>Coca-Cola</span><div style="height:10px;width:20.2%;background:var(--g-dark);border-radius:5px;"></div><b style="text-align:right;">43</b>
+          <b>10</b><span>Michelob</span><div style="height:10px;width:16.4%;background:var(--g-dark);border-radius:5px;"></div><b style="text-align:right;">35</b>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== FINDINGS 2024 FORWARD ===== -->
+    <h3 style="font-family:sans-serif;font-size:1.1rem;color:var(--g-dark);margin:2.4rem 0 0;">Findings from Data Collection, 2024 Forward</h3>
+    <div class="grid-3" style="margin-top:1rem;">
+      <div class="card">
+        <a href="Other Photos/2026_YinR_SycamoreMall.jpg" target="_blank"><img src="Other Photos/2026_YinR_SycamoreMall.jpg" alt="Litter map of the Sycamore Mall parking lot" style="width:100%;height:170px;object-fit:cover;border:3px solid var(--g-dark);border-radius:8px;box-sizing:border-box;display:block;margin-bottom:.9rem;"></a>
+        <h3>&#x1F17F;&#xFE0F; Sycamore Mall Parking Lot</h3>
+        <p>Parking lots are consistently the most littered areas we find.</p>
+      </div>
+      <div class="card">
+        <a href="Other Photos/2026_YinR_WhisperingMeadows.jpg" target="_blank"><img src="Other Photos/2026_YinR_WhisperingMeadows.jpg" alt="Litter map of the Whispering Meadows neighborhood with trash can locations" style="width:100%;height:170px;object-fit:cover;border:3px solid var(--g-dark);border-radius:8px;box-sizing:border-box;display:block;margin-bottom:.9rem;"></a>
+        <h3>&#x1F3E1; Whispering Meadows</h3>
+        <p>The Whispering Meadows neighborhood is a hotspot, and that is spilling over into the wetland. There is also a higher density of plastic bag litter in the park area relative to the mix we see in other locations.</p>
+      </div>
+      <div class="card">
+        <a href="Other Photos/2026_YinR_RiverFrontCrossings.jpg" target="_blank"><img src="Other Photos/2026_YinR_RiverFrontCrossings.jpg" alt="Litter map of the Riverfront Crossings hotspot, marked with a red arrow" style="width:100%;height:170px;object-fit:cover;border:3px solid var(--g-dark);border-radius:8px;box-sizing:border-box;display:block;margin-bottom:.9rem;"></a>
+        <h3>&#x1F30A; Riverfront Crossings</h3>
+        <p>In 2026 this location was identified as a hotspot for trash. This is particularly bad given the only place for the litter to go is in the river.</p>
+      </div>
+    </div>
+    <p style="font-family:sans-serif;font-size:.85rem;margin-top:1rem;"><a class="card-link" href="data.html" target="_blank" rel="noopener">&#x1F5FA; Explore these areas on the interactive litter map &rarr;</a></p>
+
+    <!-- ===== FLIER + CALL TO ACTION ===== -->
+    <div style="text-align:center;margin:2.4rem 0 .6rem;">
+      <h3 style="font-size:1.4rem;color:var(--g-dark);margin-bottom:1rem;">Join us in 2027!</h3>
+      <a class="btn btn-amber" href="https://www.meetup.com/iowa-city-litter-crew/" target="_blank" rel="noopener">Join the Meetup</a>
+      <p style="font-family:sans-serif;font-size:.85rem;margin-top:1rem;"><a class="card-link" href="2026%20Year%20in%20Review.pdf" target="_blank" rel="noopener">&#x1F4C4; Download the 2026 Year in Review flier (PDF)</a></p>
+    </div>
+
+  </div><!-- end tab-yearend -->
+
 </div><!-- end events wrap -->
 
 <!-- IN THE MEDIA -->
@@ -882,6 +997,46 @@ function toggleAccord(hd) {
   }
 }
 
+// Good News feed
+(function() {
+  var FEED = 'https://news.google.com/rss/search?q=litter+cleanup&hl=en-US&gl=US&ceid=US:en';
+  var API  = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(FEED) + '&count=3';
+
+  function loadNews() {
+    var btn  = document.getElementById('news-refresh-btn');
+    var wrap = document.getElementById('news-carousel-wrap');
+    btn.disabled = true;
+    wrap.innerHTML = '<p style="color:var(--text-lt);text-align:center;padding:2rem 0;">Loading stories…</p>';
+    fetch(API)
+      .then(function(r) { return r.json(); })
+      .then(function(data) {
+        var items = (data.items || []).slice(0, 3);
+        if (!items.length) throw new Error('empty');
+        wrap.innerHTML = '<div class="grid-3">' + items.map(function(it) {
+          var date = new Date(it.pubDate).toLocaleDateString('en-US', {month:'short', day:'numeric', year:'numeric'});
+          var desc = it.description.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+          if (desc.length > 120) desc = desc.slice(0, 120) + '…';
+          var source = it.author || (function(){ try { return new URL(it.link).hostname.replace('www.',''); } catch(e){ return ''; } })();
+          return '<div class="card">'
+            + '<p style="font-size:.78rem;color:var(--text-lt);margin-bottom:.4rem;">' + source + (source && date ? ' &bull; ' : '') + date + '</p>'
+            + '<h3 style="font-size:1rem;line-height:1.4;"><a href="' + it.link + '" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">' + it.title + '</a></h3>'
+            + '<p style="font-size:.88rem;color:var(--text-mid);margin-top:.5rem;">' + desc + '</p>'
+            + '<a href="' + it.link + '" target="_blank" rel="noopener" class="card-link" style="font-size:.85rem;">Read more &rarr;</a>'
+            + '</div>';
+        }).join('') + '</div>';
+        btn.disabled = false;
+      })
+      .catch(function() {
+        wrap.innerHTML = '<p style="color:var(--text-lt);text-align:center;padding:2rem 0;">Could not load stories — try refreshing.</p>';
+        btn.disabled = false;
+      });
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    loadNews();
+    document.getElementById('news-refresh-btn').addEventListener('click', loadNews);
+  });
+})();
 </script>
 </body>
 </html>
