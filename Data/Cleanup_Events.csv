@@ -17,21 +17,22 @@ Date,Bags Picked Up,Location,Attendee Count,Event Name,lat,lon,URL,Photo Link
 10/12/2025,10,Pepperwood Plaza,5,,41.64091944,-91.52075278,https://www.meetup.com/iowa-city-litter-crew/events/311463742/?eventOrigin=group_calendar, 
 11/1/2025,13,Ralston Creek Downtown,5,,41.65803667,-91.52878667,https://www.meetup.com/iowa-city-litter-crew/events/311506720/?eventOrigin=group_calendar, 
 11/15/2025,22,Whispering Meadows Wetland,5,,41.630323,-91.502651,https://www.meetup.com/iowa-city-litter-crew/events/311657219/?eventOrigin=group_calendar, 
-2/8/2026,10,Sycamore Greenway,,,,,https://www.meetup.com/iowa-city-litter-crew/events/313219484/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.630572399722&lon=-91.507202199722&zoom=17&photoId=546733&load=true
-3/1/2026,14,Whispering Meadows,,,,,,https://openlittermap.com/global?lat=41.6298893&lon=-91.4989896&zoom=17&photoId=546737&load=true
-3/7/2026,9,Ralston Creek,,,,,https://www.meetup.com/iowa-city-litter-crew/events/313050062/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.659792&lon=-91.528983&zoom=17.00&load=true&photo=546738
-4/4/2026,3,Terry Trueblood,,,,,https://www.meetup.com/iowa-city-litter-crew/events/313050220/?eventOrigin=group_events_list, 
-4/11/2026,6,Northside Neighborhood,,,,,https://www.meetup.com/iowa-city-litter-crew/events/313702192/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.666836111111&lon=-91.527213888889&zoom=17&photoId=546734&load=true
-4/19/2026,25,Whispering Meadows,,,,,https://www.meetup.com/iowa-city-litter-crew/events/313050261/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.629791666667&lon=-91.498977777778&zoom=17&photoId=546328&load=true
-5/2/2026,7,Bowery Steet,,,,,https://www.meetup.com/iowa-city-litter-crew/events/314352910/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.653108699722&lon=-91.5295262&zoom=17&photoId=546735&load=true
-5/30/2026,4,Sycamore Mall,,,,,https://www.meetup.com/iowa-city-litter-crew/events/314516247/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.641788099722&lon=-91.507475799722&zoom=17&photoId=546736&load=true
-6/6/2026,8,Westside Neighborhood,,,,,https://www.meetup.com/iowa-city-litter-crew/events/314767004/?eventOrigin=group_events_list, 
-6/27/2026,10,Iowa River Corridor Trail,,,,,https://www.meetup.com/iowa-city-litter-crew/events/315145213/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.648890&lon=-91.534669&zoom=17.00&photo=545909&load=true&open=true
+2/8/2026,10,Sycamore Greenway,,,41.630188,-91.50749,https://www.meetup.com/iowa-city-litter-crew/events/313219484/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.630572399722&lon=-91.507202199722&zoom=17&photoId=546733&load=true
+3/1/2026,14,Whispering Meadows,,,41.630323,-91.502651,,https://openlittermap.com/global?lat=41.6298893&lon=-91.4989896&zoom=17&photoId=546737&load=true
+3/7/2026,9,Ralston Creek,,,41.65803667,-91.52878667,https://www.meetup.com/iowa-city-litter-crew/events/313050062/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.659792&lon=-91.528983&zoom=17.00&load=true&photo=546738
+4/4/2026,3,Terry Trueblood,,,41.62701715,-91.53008394,https://www.meetup.com/iowa-city-litter-crew/events/313050220/?eventOrigin=group_events_list, 
+4/11/2026,6,Northside Neighborhood,,,41.66684,-91.527168,https://www.meetup.com/iowa-city-litter-crew/events/313702192/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.666836111111&lon=-91.527213888889&zoom=17&photoId=546734&load=true
+4/19/2026,25,Whispering Meadows,,,41.630323,-91.502651,https://www.meetup.com/iowa-city-litter-crew/events/313050261/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.629791666667&lon=-91.498977777778&zoom=17&photoId=546328&load=true
+5/2/2026,7,Bowery Steet,,,41.6559,-91.5262,https://www.meetup.com/iowa-city-litter-crew/events/314352910/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.653108699722&lon=-91.5295262&zoom=17&photoId=546735&load=true
+5/30/2026,4,Sycamore Mall,,,41.642655,-91.50772833,https://www.meetup.com/iowa-city-litter-crew/events/314516247/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.641788099722&lon=-91.507475799722&zoom=17&photoId=546736&load=true
+6/6/2026,8,Westside Neighborhood,,,41.65019,-91.57707,https://www.meetup.com/iowa-city-litter-crew/events/314767004/?eventOrigin=group_events_list, 
+6/27/2026,10,Iowa River Corridor Trail,,,41.6459167,-91.5355833,https://www.meetup.com/iowa-city-litter-crew/events/315145213/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.648890&lon=-91.534669&zoom=17.00&photo=545909&load=true&open=true
 8/1/2026,,Wetherby Park Walk,,,,,Rescheduled due to weather., 
 9/6/2026,11,Ralston Creek,6,,41.65803667,-91.52878667,https://www.meetup.com/iowa-city-litter-crew/events/315150894/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.658762&lon=-91.528795&zoom=17.00&load=true&open=true&filter=date%3A2026-09-01&fromDate=2026-09-01&toDate=2026-09-30&photo=553161
 9/20/2026,10,Wetherby Park Walk,7,,41.634082,-91.518655,https://www.meetup.com/iowa-city-litter-crew/events/316065402/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.634895&lon=-91.516188&zoom=17.00&load=true&open=true&filter=category%3Acivic&fromDate=2026-09-01&toDate=2026-09-30&photo=555232
 10/3/2026,12,Miller Orchard Neighborhood,10,,41.64924,-91.54778,https://www.meetup.com/iowa-city-litter-crew/events/315356586/?eventOrigin=group_events_list, 
 10/17/2026,,Northside Neighborhood,,,,,Cancelled, 
-11/7/2026,,Sycamore Greenway,,,,,https://www.meetup.com/iowa-city-litter-crew/events/315150564/?eventOrigin=group_events_list, 
-11/14/2026,,Whispering Meadows,,,,,https://www.meetup.com/iowa-city-litter-crew/events/315151008/?eventOrigin=group_events_list, 
+11/14/2026,18,Whispering Meadows,9,,41.630323,-91.502651,https://www.meetup.com/iowa-city-litter-crew/events/315151008/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.630568&lon=-91.496758&zoom=17.00&load=true&open=true&filter=date%3A2026-11-01&fromDate=2026-11-01&toDate=2026-11-30&photo=563486
+11/21/2026,5,Sycamore Greenway,5,,41.630188,-91.50749,https://www.meetup.com/iowa-city-litter-crew/events/315150564/?eventOrigin=group_events_list,https://openlittermap.com/global?lat=41.631659&lon=-91.510588&zoom=17.00&load=true&open=true&filter=date%3A2026-11-01&fromDate=2026-11-01&toDate=2026-11-30&photo=563516
 12/5/2026,,Can Shed Tour,,,,,https://www.meetup.com/iowa-city-litter-crew/events/317093505/?eventOrigin=group_events_list,
+1/2/2027,,Whispering Meadows,,,41.630323,-91.502651,https://www.meetup.com/iowa-city-litter-crew/events/317972557/?eventOrigin=group_events_list,
